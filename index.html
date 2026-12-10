@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حسنات ✨ | نور يهديك</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Cairo',sans-serif;background:#07120e;color:#fff}
+.hero{text-align:center;padding:45px 20px 30px;background:radial-gradient(circle at 50% 0%,#0f6b4a,#07120e 70%)}
+.hero h1{font-family:'Amiri',serif;font-size:62px;background:linear-gradient(180deg,#fff,#f5d76e);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#d8e8df;margin-top:8px}
+.quran-bar{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.85);backdrop-filter:blur(15px);border-bottom:1px solid rgba(212,175,55,.4);padding:12px 15px;display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.quran-bar b{color:#f5d76e;font-size:14px}
+audio{width:220px;height:32px}
+.btn{border:none;cursor:pointer;padding:12px 22px;border-radius:100px;font-family:inherit;font-weight:900;background:linear-gradient(135deg,#d4af37,#f5d76e);color:#07120e}
+.btn2{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.2);padding:10px 18px;border-radius:100px;font-weight:700;cursor:pointer}
+.nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px}
+.nav a{background:rgba(255,255,255,.1);padding:10px 16px;border-radius:100px;font-weight:700;font-size:13px}
+.wrap{max-width:900px;margin:auto;padding:15px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(212,175,55,.25);border-radius:26px;padding:24px;margin:16px 0}
+.card h2{font-size:23px;margin-bottom:14px;color:#f5d76e}
+.ayah{font-family:'Amiri',serif;font-size:28px;text-align:center;line-height:2}
+.dhikr{background:rgba(0,0,0,.3);padding:15px;border-radius:16px;margin:10px 0;line-height:2}
+.dhikr b{color:#f5d76e}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tab{padding:9px 16px;border-radius:100px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;font-family:inherit;font-weight:700}
+.tab.active{background:#f5d76e;color:#07120e}
+.prayer-step{display:flex;gap:15px;align-items:center;background:rgba(0,0,0,.25);padding:14px;border-radius:18px;margin:10px 0}
+.figure{width:70px;height:90px;flex-shrink:0;position:relative}
+.head{width:22px;height:22px;background:#f5d76e;border-radius:50%;margin:auto;opacity:.9}
+.body-shape{width:14px;background:#f5d76e;margin:4px auto;border-radius:6px}
+.stand .body-shape{height:48px}
+.ruku .body-shape{height:14px;width:52px;margin-top:18px}
+.sujud .body-shape{height:14px;width:52px;margin-top:42px}
+.sujud .head{position:absolute;top:48px;left:8px}
+.tashahud .body-shape{height:30px}
+.arrow{color:#f5d76e;font-size:20px}
+.check{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.08);padding:13px;border-radius:14px;margin:8px 0}
+.check input{width:22px;height:22px;accent-color:#f5d76e}
+.check.done{opacity:.6;text-decoration:line-through}
+.progress{height:12px;background:rgba(255,255,255,.15);border-radius:100px;overflow:hidden;margin:12px 0}
+#bar{height:100%;width:0%;background:linear-gradient(90deg,#d4af37,#f5d76e);transition:.4s}
+#count{font-size:80px;font-weight:900;text-align:center;background:linear-gradient(180deg,#fff,#f5d76e);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+footer{text-align:center;padding:30px;color:#8aa096;line-height:1.9}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<div style="font-size:70px">🌙</div>
+<h1>حسنات</h1>
+<p>موقع يجمع لك الحسنات و يهديك للخير • صدقة جارية</p>
+<p style="color:#f5d76e;font-weight:700">✨ 1 رجب 1448 - بداية الخير ✨</p>
+</div>
+
+<div class="quran-bar">
+<b>🎧 قرآن هادئ - اضغط تشغيل و ارتاح</b>
+<audio controls preload="none">
+<source src="https://server8.mp3quran.net/afs/001.mp3" type="audio/mpeg">
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/001.mp3" type="audio/mpeg">
+</audio>
+<button class="btn2" onclick="document.querySelector('audio').play()">▶ تشغيل</button>
+</div>
+
+<div class="nav">
+<a href="#quran">📖 آية اليوم</a>
+<a href="#salah">🕌 تعلم الصلاة</a>
+<a href="#adhkar">📿 الأذكار</a>
+<a href="#daily">✅ متابعتي اليومية</a>
+<a href="#tasbih">🤲 سبحة</a>
+</div>
+
+<div class="wrap">
+
+<div class="card" id="quran">
+<h2>📖 آية اليوم</h2>
+<div class="ayah">﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾</div>
+<p style="text-align:center;color:#f5d76e">سورة طه - 114</p>
+<p style="line-height:1.9;margin-top:12px;color:#e8f0ea">ربي يقولك اطلب العلم و الهداية كل يوم. كل آية تتعلمها ترفعك درجة عند ربي.</p>
+</div>
+
+<div class="card" id="salah">
+<h2>🕌 تعلم الصلاة خطوة بخطوة - رسومات بدون أرواح</h2>
+<p style="color:#d8e8df;font-size:14px">رسومات توضيحية فقط - أشكال و أسهم بدون وجه و بدون ملامح</p>
+
+<div class="prayer-step">
+<div class="figure stand"><div class="head"></div><div class="body-shape"></div></div>
+<div><b>1. القيام و التكبير</b><br>قف مستقيم، قل "الله أكبر" و حط يديك على صدرك. اقرأ الفاتحة و سورة قصيرة.</div>
+</div>
+
+<div class="prayer-step">
+<div class="figure ruku"><div class="head"></div><div class="body-shape"></div></div>
+<div><b>2. الركوع</b><br>انحني و حط يديك على ركبتيك. قل 3 مرات: "سبحان ربي العظيم"</div>
+</div>
+
+<div class="prayer-step">
+<div class="figure stand"><div class="head"></div><div class="body-shape"></div></div>
+<div><b>3. الرفع من الركوع</b><br>ارجع قف و قل: "سمع الله لمن حمده، ربنا و لك الحمد"</div>
+</div>
+
+<div class="prayer-step">
+<div class="figure sujud"><div class="head"></div><div class="body-shape"></div></div>
+<div><b>4. السجود</b><br>اسجد على 7 أعضاء. قل 3 مرات: "سبحان ربي الأعلى" و ادعي ربي واش تحب.</div>
+</div>
+
+<div class="prayer-step">
+<div class="figure tashahud"><div class="head"></div><div class="body-shape"></div></div>
+<div><b>5. التشهد</b><br>اجلس و اقرأ التحيات. في الركعة الأخيرة زد الصلاة الإبراهيمية ثم سلم يمين و يسار.</div>
+</div>
+
+<div style="background:#fff3cd;color:#333;padding:14px;border-radius:14px;line-height:1.8;margin-top:12px">
+<b>عدد الركعات:</b><br>
+الفجر 2 • الظهر 4 • العصر 4 • المغرب 3 • العشاء 4<br>
+<b>الوضوء قبل الصلاة واجب:</b> اغسل وجهك، يديك، امسح راسك، و اغسل رجليك.
+</div>
+</div>
+
+<div class="card" id="adhkar">
+<h2>📿 الأذكار الكاملة</h2>
+<div class="tabs">
+<button class="tab active" onclick="showDhikr('morning',this)">☀️ أذكار الصباح</button>
+<button class="tab" onclick="showDhikr('evening',this)">🌙 أذكار المساء</button>
+<button class="tab" onclick="showDhikr('after',this)">🕌 بعد الصلاة</button>
+<button class="tab" onclick="showDhikr('sleep',this)">😴 قبل النوم</button>
+</div>
+
+<div id="morning">
+<div class="dhikr"><b>1. آية الكرسي - مرة واحدة</b><br>اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ...</div>
+<div class="dhikr"><b>2. سورة الإخلاص و الفلق و الناس - 3 مرات</b><br>تحميك من كل شر</div>
+<div class="dhikr"><b>3. أصبحنا و أصبح الملك لله - مرة</b><br>أصبحنا و أصبح الملك لله و الحمد لله، لا إله إلا الله وحده لا شريك له</div>
+<div class="dhikr"><b>4. سبحان الله وبحمده - 100 مرة</b><br>تحط خطاياك ولو كانت مثل زبد البحر</div>
+<div class="dhikr"><b>5. أستغفر الله - 100 مرة</b><br>يفتح لك أبواب الرزق</div>
+</div>
+
+<div id="evening" style="display:none">
+<div class="dhikr"><b>1. آية الكرسي - مرة</b></div>
+<div class="dhikr"><b>2. أمسينا و أمسى الملك لله</b><br>أمسينا و أمسى الملك لله و الحمد لله</div>
+<div class="dhikr"><b>3. أعوذ بكلمات الله التامات من شر ما خلق - 3 مرات</b><br>تحميك من كل أذى في الليل</div>
+<div class="dhikr"><b>4. بسم الله الذي لا يضر مع اسمه شيء - 3 مرات</b></div>
+</div>
+
+<div id="after" style="display:none">
+<div class="dhikr"><b>بعد كل صلاة:</b><br>أستغفر الله 3 مرات • اللهم أنت السلام و منك السلام<br>سبحان الله 33 • الحمد لله 33 • الله أكبر 33 • ثم لا إله إلا الله وحده لا شريك له</div>
+</div>
+
+<div id="sleep" style="display:none">
+<div class="dhikr"><b>قبل النوم:</b><br>باسمك اللهم أموت و أحيا<br>آية الكرسي • سورة الملك (تحميك من عذاب القبر)<br>سبحان الله 33 • الحمد لله 33 • الله أكبر 34</div>
+</div>
+</div>
+
+<div class="card" id="daily">
+<h2>✅ متابعتي اليومية - راقب نفسك كل يوم</h2>
+<p>علم على واش درت اليوم، و النسبة تطلع وحدها و تتحفظ</p>
+<div class="progress"><div id="bar"></div></div>
+<p id="dailyText" style="color:#f5d76e;font-weight:700">0% - ابدأ يومك بالخير</p>
+<div id="dailyList"></div>
+<button class="btn" onclick="resetDaily()" style="margin-top:12px">↺ تصفير اليوم الجديد</button>
+</div>
+
+<div class="card" style="text-align:center" id="tasbih">
+<h2>🤲 سبحة حسنات</h2>
+<div id="count">0</div>
+<p>سبحان الله و الحمد لله و لا إله إلا الله و الله أكبر</p>
+<p id="msg" style="color:#f5d76e;font-weight:700;min-height:24px">اضغط و ابدأ</p>
+<button class="btn" onclick="tasbih()">سبحان الله ✨</button>
+</div>
+
+<div class="card" style="text-align:center;background:linear-gradient(135deg,#d4af37,#f5d76e);color:#07120e">
+<h2 style="color:#07120e">💌 انشر الموقع و تدي أجر كل واحد يدخل</h2>
+<button class="btn" style="background:#07120e;color:#f5d76e" onclick="share()">انسخ الرابط و ابعثو لصحابك 🚀</button>
+</div>
+
+</div>
+
+<footer>
+<b style="color:#f5d76e">موقع حسنات</b><br>
+صدقة جارية • صُنع بحب في تيزي وزو 🇩🇿<br>
+اللهم اهدنا و اهد بنا
+</footer>
+
+<script>
+function showDhikr(id,btn){
+['morning','evening','after','sleep'].forEach(x=>document.getElementById(x).style.display='none');
+document.getElementById(id).style.display='block';
+document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+}
+const tasks=[
+"صليت الفجر في وقته",
+"قرأت أذكار الصباح",
+"قرأت آية اليوم",
+"صليت الظهر",
+"صليت العصر",
+"صليت المغرب",
+"صليت العشاء",
+"قرأت أذكار المساء",
+"استغفرت 100 مرة",
+"سبحت 100 مرة",
+"قرأت سورة الملك قبل النوم",
+"ما درتش ذنب و تبت اليوم"
+];
+let saved=JSON.parse(localStorage.getItem('hasanat_daily')||'[]');
+const list=document.getElementById('dailyList');
+function renderDaily(){
+list.innerHTML='';
+tasks.forEach((t,i)=>{
+let div=document.createElement('label');
+div.className='check'+(saved.includes(i)?' done':'');
+div.innerHTML=`<input type="checkbox" ${saved.includes(i)?'checked':''} onchange="toggleDaily(${i},this.checked)"> ${t}`;
+list.appendChild(div);
+});
+let p=Math.round(saved.length/tasks.length*100);
+document.getElementById('bar').style.width=p+'%';
+document.getElementById('dailyText').innerText=p+'% - '+(p==100?'ماشاء الله! يوم كامل حسنات 🌙':p>=50?'راك في الطريق الصحيح، كمل 💪':'ابدأ يومك بالخير');
+}
+function toggleDaily(i,checked){
+if(checked && !saved.includes(i)) saved.push(i);
+if(!checked) saved=saved.filter(x=>x!==i);
+localStorage.setItem('hasanat_daily',JSON.stringify(saved));
+renderDaily();
+}
+function resetDaily(){saved=[];localStorage.removeItem('hasanat_daily');renderDaily();}
+renderDaily();
+let n=parseInt(localStorage.getItem('tasbih')||'0');
+document.getElementById('count').innerText=n;
+function tasbih(){
+n++;localStorage.setItem('tasbih',n);
+document.getElementById('count').innerText=n;
+let m=document.getElementById('msg');
+if(n==33)m.innerText='33 تسبيحة! كملتها كيما بعد الصلاة';
+if(n==100)m.innerText='100 تسبيحة! غفر الله لك 🤲';
+if(n>100)m.innerText='ربي يبارك فيك، الحسنات تتضاعف في رجب!';
+}
+function share(){navigator.clipboard.writeText(location.href);alert('تم نسخ الرابط! ابعثو في واتساب و تيك توك ✨');}
+</script>
+</body>
+  </html>
